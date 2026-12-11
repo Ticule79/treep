@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://cqzguicyvkqkrdkmelxg.supabase.co; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Treep</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><img src="icone.png" alt=""><h1 id="title">Treep</h1></header>
+<p id="msg" role="status" aria-live="polite"></p>
+<form id="form" hidden>
+  <p><label id="l-pw" for="pw"></label><br><input id="pw" type="password" autocomplete="new-password" minlength="8" required></p>
+  <p><label id="l-pw2" for="pw2"></label><br><input id="pw2" type="password" autocomplete="new-password" minlength="8" required></p>
+  <p><button id="save" type="submit"></button></p>
+</form>
+<noscript>Active JavaScript pour continuer. / Enable JavaScript to continue.</noscript>
+<script src="supabase-2.120.0.js"></script>
+<script src="compte.js"></script>
+</body>
+</html>

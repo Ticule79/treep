@@ -8,3 +8,7 @@ hr { border: 0; border-top: 1px solid #D9C9A8; margin: 3rem 0; }
 .muted { color: #6F7563; font-size: .9rem; }
 table { border-collapse: collapse; width: 100%; }
 td, th { border: 1px solid #D9C9A8; padding: .4rem .6rem; text-align: left; vertical-align: top; }
+.error { color: #A33A2A; }
+input { font: inherit; padding: .5rem .6rem; border: 1px solid #D9C9A8; border-radius: 8px; width: min(100%, 22rem); background: #fff; }
+button { font: inherit; font-weight: 700; padding: .6rem 1.2rem; border: 0; border-radius: 10px; background: #5E8F3A; color: #fff; cursor: pointer; }
+button:disabled { opacity: .5; }
