@@ -21,40 +21,57 @@
 <tr><th>Donnée</th><th>À quoi elle sert</th><th>Où elle va</th></tr>
 <tr><td>Adresse e-mail et mot de passe</td><td>Créer ton compte, te connecter, réinitialiser ton mot de passe</td><td>Serveur Treep (mot de passe chiffré, jamais lisible)</td></tr>
 <tr><td>Pseudo</td><td>Te retrouver entre amis (Treebu), classement Canopée, défis</td><td>Serveur Treep, visible des autres joueurs</td></tr>
-<tr><td>Progression de jeu (Feuilles, Sève, Racines, déchets ramassés par catégorie, km, Glands, objets et équipements possédés)</td><td>Faire fonctionner le jeu et la sauvegarder si tu changes de téléphone</td><td>Téléphone et serveur Treep</td></tr>
-<tr><td>Position GPS pendant une balade</td><td>Mesurer la distance parcourue</td><td><strong>Reste sur ton téléphone.</strong> Seule la ville et le pays de fin de balade sont envoyés au serveur (carte de la Forêt commune). Une ville n'est affichée publiquement qu'à partir de 2 joueurs, sans nom.</td></tr>
-<tr><td>Nombre de pas (capteur du téléphone)</td><td>Mesurer la balade et limiter la triche</td><td>Reste sur ton téléphone ; seuls les km retenus rejoignent ta progression</td></tr>
-<tr><td>Photos du ramassage</td><td>Compter les déchets sur la photo</td><td><strong>Restent sur ton téléphone</strong> et ne sont jamais envoyées. Seule une empreinte (une suite de chiffres qui ne permet pas de refaire l'image) est gardée pour refuser une photo déjà utilisée.</td></tr>
-<tr><td>Amis, demandes d'amis, défis, balades en duo, ligue de la semaine</td><td>Fonctions entre amis</td><td>Serveur Treep ; tes amis voient ton pseudo, ton niveau, tes Racines et tes déchets de la semaine</td></tr>
-<tr><td>Achats</td><td>Te donner ce que tu as acheté</td><td>Le paiement passe uniquement par Google Play : Treep ne voit jamais ta carte, seulement le produit acheté</td></tr>
 <tr><td>Tranche d'âge (15 ans et plus, ou 13–14 ans avec accord d'un parent ; jamais la date de naissance)</td><td>Respecter l'âge minimum et l'accord parental</td><td>Serveur Treep</td></tr>
+<tr><td>Progression de jeu (Feuilles, Sève, Racines, déchets ramassés par catégorie, km, Glands, objets et équipements possédés)</td><td>Faire fonctionner le jeu et le sauvegarder si tu changes de téléphone</td><td>Téléphone et serveur Treep</td></tr>
+<tr><td>Position GPS pendant une balade</td><td>Mesurer la distance parcourue</td><td><strong>Reste sur ton téléphone.</strong> Seuls la ville et le pays de fin de balade sont envoyés au serveur (carte de la Forêt commune) ; pour les trouver, le téléphone envoie la position de fin de balade au service de géocodage de Google. Une ville n'est affichée publiquement qu'à partir de 2 joueurs, sans nom.</td></tr>
+<tr><td>Nombre de pas (capteur du téléphone)</td><td>Mesurer la balade et limiter la triche</td><td>Reste sur ton téléphone ; seuls les km retenus rejoignent ta progression</td></tr>
+<tr><td>Photos du ramassage</td><td>Compter les déchets sur la photo</td><td><strong>Restent sur ton téléphone</strong> et ne sont jamais envoyées. Seule une empreinte des 30 dernières photos (une suite de chiffres qui ne permet pas de refaire l'image) est gardée dans ta sauvegarde de jeu, sur le téléphone et le serveur, pour refuser une photo déjà utilisée.</td></tr>
+<tr><td>Amis, demandes d'amis, défis, balades en duo, ligue de la semaine</td><td>Fonctions entre joueurs</td><td>Serveur Treep. Tes amis voient ton pseudo, ton niveau, tes Racines, tes déchets de la semaine et le jour de ta dernière balade. Les participants d'un défi voient ton pseudo et ton score dans ce défi ; les joueurs de ton groupe de Canopée (20 au plus) voient ton pseudo et ton score de la semaine.</td></tr>
+<tr><td>Achats</td><td>Te donner ce que tu as acheté et te le rendre si tu changes de téléphone</td><td>Le paiement passe uniquement par Google Play : Treep ne voit jamais ta carte. Le serveur garde le produit acheté et le reçu Google Play, vérifié auprès de Google.</td></tr>
+<tr><td>Dates de création du compte, de dernière connexion et de dernière sauvegarde</td><td>Faire fonctionner le compte, supprimer les comptes inactifs</td><td>Serveur Treep</td></tr>
 <tr><td>Langue choisie</td><td>Afficher l'appli en français ou en anglais</td><td>Téléphone et serveur Treep</td></tr>
 </table>
 <p>Les rappels (1 par jour à 19 h) sont programmés sur ton téléphone : aucun serveur ne les envoie.</p>
 
 <h2>Base légale</h2>
-<p>L'exécution du contrat (les conditions d'utilisation que tu acceptes en créant ton compte) pour tout ce qui fait fonctionner le jeu. Ton consentement pour la localisation, l'activité physique, l'appareil photo et les notifications : le téléphone te le demande, tu peux le retirer à tout moment dans ses réglages. Notre intérêt légitime pour la lutte contre la triche (pas, vitesse, empreintes de photos).</p>
+<ul>
+<li><strong>Exécution du contrat</strong> (les conditions d'utilisation acceptées à l'inscription) : compte, jeu et sauvegarde, fonctions entre joueurs, mesure de la balade (position, pas), photo du ramassage, achats. Le téléphone te demande en plus l'autorisation d'utiliser la position, l'activité physique et l'appareil photo ; tu peux la retirer dans ses réglages, la balade se mesure alors moins bien ou plus du tout.</li>
+<li><strong>Consentement</strong> : les rappels (notifications), que tu peux couper à tout moment dans le Profil.</li>
+<li><strong>Intérêt légitime</strong> : la lutte contre la triche (pas, vitesse, empreintes de photos, plafonds quotidiens) et la sécurité des comptes.</li>
+</ul>
 
 <h2>Prestataires</h2>
 <ul>
-<li><strong>Supabase</strong> : hébergement du serveur et des comptes, centre de données à Paris (Union européenne).</li>
+<li><strong>Supabase, Inc.</strong> (États-Unis) : hébergement du serveur et des comptes. Les données sont stockées à Paris (Union européenne). Un accès technique depuis l'étranger (support, maintenance) reste possible ; il est encadré par l'accord de traitement des données de Supabase et les clauses contractuelles types de la Commission européenne.</li>
 <li><strong>Google</strong> : paiements (Google Play), comptage des objets sur la photo (ML Kit, exécuté sur le téléphone), traduction de la position de fin de balade en nom de ville (service de géocodage du téléphone).</li>
+<li><strong>GitHub, Inc.</strong> (États-Unis) : hébergement de ce site. GitHub peut enregistrer l'adresse IP des visiteurs pour la sécurité de son service. Ce site n'utilise ni cookie ni traceur.</li>
 </ul>
 
 <h2>Combien de temps ?</h2>
-<p>Tant que ton compte existe. Quand tu le supprimes, tout est effacé tout de suite : compte, progression, amis, défis, ligue, contributions à la carte. Les totaux anonymes de la Forêt commune ne permettent pas de te retrouver.</p>
+<ul>
+<li>Ton compte et tout ce qui va avec : tant que tu l'utilises. <strong>Sans aucune activité (connexion ou balade sauvegardée) pendant 3 ans, il est supprimé automatiquement.</strong></li>
+<li>Quand tu le supprimes, tout est effacé tout de suite : compte, progression, achats enregistrés, amis, défis, ligue, contributions à la carte. Des copies peuvent rester quelques jours dans les sauvegardes techniques de l'hébergeur, jusqu'à leur effacement automatique. La Forêt commune est recalculée sans toi.</li>
+<li>Données techniques effacées en route : classement Canopée au bout de 8 semaines (on garde seulement ta dernière ligue), défis 30 jours après leur fin, balades en duo au bout de 30 jours.</li>
+<li>Les reçus d'achat sont aussi gardés par Google Play, selon ses propres règles.</li>
+</ul>
 
 <h2>Tes droits</h2>
-<p>Tu peux accéder à tes données, les corriger, les récupérer, t'opposer à un traitement, le limiter ou tout effacer. Supprimer ton compte : <strong>Profil → Supprimer mon compte</strong> dans l'appli, ou voir <a href="suppression-compte.html">cette page</a>. Pour le reste, écris à <a href="mailto:novera.app.contact@gmail.com">novera.app.contact@gmail.com</a> ; réponse sous un mois. Tu peux aussi saisir la <a href="https://www.cnil.fr/fr/plaintes">CNIL</a>.</p>
+<p>Tu peux accéder à tes données, les corriger, les récupérer (portabilité), t'opposer à un traitement, le limiter ou tout effacer.</p>
+<ul>
+<li><strong>Effacer</strong> : <strong>Profil → Supprimer mon compte</strong> dans l'appli, ou voir <a href="suppression-compte.html">cette page</a>.</li>
+<li><strong>Corriger</strong> : ton pseudo et ta langue se changent dans le Profil.</li>
+<li><strong>Recevoir une copie</strong> de tes données dans un fichier lisible (JSON), ou tout autre droit : écris à <a href="mailto:novera.app.contact@gmail.com">novera.app.contact@gmail.com</a> depuis l'adresse de ton compte. Réponse sous un mois.</li>
+</ul>
+<p>Tu peux aussi saisir la <a href="https://www.cnil.fr/fr/plaintes">CNIL</a>.</p>
 
 <h2>Âge</h2>
 <p>Treep s'adresse aux personnes de 13 ans et plus. À la création du compte, tu indiques ta tranche d'âge ; l'appli refuse les moins de 13 ans. À 13 ou 14 ans, un parent doit donner son accord avant la création du compte (loi Informatique et Libertés, article 45). Un parent peut demander l'accès aux données de son enfant ou leur suppression à novera.app.contact@gmail.com.</p>
 
 <h2>Sécurité</h2>
-<p>Connexions chiffrées (HTTPS), mots de passe chiffrés, chaque joueur n'accède qu'à ses propres données et à ce que ses amis peuvent voir.</p>
+<p>Connexions chiffrées (HTTPS). Mots de passe chiffrés, jamais lisibles. Session de connexion gardée dans le coffre-fort chiffré du téléphone. Chaque joueur n'accède qu'à ses propres données et à ce que ses amis peuvent voir. Achats vérifiés auprès de Google Play. En cas de fuite de données présentant un risque pour toi, nous prévenons la CNIL sous 72 heures, et toi aussi si le risque est élevé.</p>
 
 <h2>Changements</h2>
-<p>Si cette politique change, la date en haut de page change aussi ; pour un changement important, l'appli te prévient.</p>
+<p>Si cette politique change, la date en haut de page change aussi ; pour un changement important, nous te prévenons avant qu'il s'applique.</p>
 
 <hr id="en">
 
@@ -70,39 +87,56 @@
 <tr><th>Data</th><th>Purpose</th><th>Where it goes</th></tr>
 <tr><td>Email address and password</td><td>Create your account, sign in, reset your password</td><td>Treep server (password hashed, never readable)</td></tr>
 <tr><td>Username</td><td>Friends (Treebu), Canopy league, challenges</td><td>Treep server, visible to other players</td></tr>
-<tr><td>Game progress (Leaves, Sap, Roots, litter picked by category, km, Acorns, items and gear owned)</td><td>Run the game and keep it if you change phones</td><td>Phone and Treep server</td></tr>
-<tr><td>GPS location during a walk</td><td>Measure the distance walked</td><td><strong>Stays on your phone.</strong> Only the city and country where the walk ends are sent (Shared forest map). A city is only shown publicly once 2 players are there, with no names.</td></tr>
-<tr><td>Step count (phone sensor)</td><td>Measure the walk and limit cheating</td><td>Stays on your phone; only the kilometres counted join your progress</td></tr>
-<tr><td>Pick-up photos</td><td>Count the litter in the photo</td><td><strong>Stay on your phone</strong> and are never uploaded. Only a fingerprint (a number that cannot rebuild the image) is kept to refuse a reused photo.</td></tr>
-<tr><td>Friends, friend requests, challenges, duo walks, weekly league</td><td>Social features</td><td>Treep server; your friends see your username, level, Roots and litter this week</td></tr>
-<tr><td>Purchases</td><td>Give you what you bought</td><td>Payment goes through Google Play only: Treep never sees your card, only the product bought</td></tr>
 <tr><td>Age range (15 and over, or 13–14 with a parent's agreement; never the date of birth)</td><td>Enforce the minimum age and parental agreement</td><td>Treep server</td></tr>
+<tr><td>Game progress (Leaves, Sap, Roots, litter picked by category, km, Acorns, items and gear owned)</td><td>Run the game and keep it if you change phones</td><td>Phone and Treep server</td></tr>
+<tr><td>GPS location during a walk</td><td>Measure the distance walked</td><td><strong>Stays on your phone.</strong> Only the city and country where the walk ends are sent (Shared forest map); to find them, the phone sends the end-of-walk position to Google's geocoding service. A city is only shown publicly once 2 players are there, with no names.</td></tr>
+<tr><td>Step count (phone sensor)</td><td>Measure the walk and limit cheating</td><td>Stays on your phone; only the kilometres counted join your progress</td></tr>
+<tr><td>Pick-up photos</td><td>Count the litter in the photo</td><td><strong>Stay on your phone</strong> and are never uploaded. Only a fingerprint of the last 30 photos (a number that cannot rebuild the image) is kept in your game save, on the phone and the server, to refuse a reused photo.</td></tr>
+<tr><td>Friends, friend requests, challenges, duo walks, weekly league</td><td>Social features</td><td>Treep server. Your friends see your username, level, Roots, litter this week and the day of your last walk. Challenge participants see your username and score in that challenge; players in your Canopy group (20 at most) see your username and weekly score.</td></tr>
+<tr><td>Purchases</td><td>Give you what you bought and restore it if you change phones</td><td>Payment goes through Google Play only: Treep never sees your card. The server keeps the product bought and the Google Play receipt, checked with Google.</td></tr>
+<tr><td>Account creation, last sign-in and last save dates</td><td>Run the account, delete inactive accounts</td><td>Treep server</td></tr>
 <tr><td>Chosen language</td><td>Show the app in French or English</td><td>Phone and Treep server</td></tr>
 </table>
 <p>Reminders (once a day at 7 pm) are scheduled on your phone: no server sends them.</p>
 
 <h2>Legal basis</h2>
-<p>Performance of the contract (the terms you accept when creating your account) for everything that runs the game. Your consent for location, physical activity, camera and notifications: your phone asks you, and you can withdraw it in its settings at any time. Our legitimate interest in preventing cheating (steps, speed, photo fingerprints).</p>
+<ul>
+<li><strong>Performance of the contract</strong> (the terms accepted at sign-up): account, game and save, social features, walk measurement (location, steps), pick-up photo, purchases. Your phone also asks your permission to use location, physical activity and the camera; you can withdraw it in its settings, and the walk is then measured less well or not at all.</li>
+<li><strong>Consent</strong>: reminders (notifications), which you can turn off at any time in the Profile.</li>
+<li><strong>Legitimate interest</strong>: preventing cheating (steps, speed, photo fingerprints, daily caps) and account security.</li>
+</ul>
 
 <h2>Service providers</h2>
 <ul>
-<li><strong>Supabase</strong>: server and account hosting, data centre in Paris (European Union).</li>
+<li><strong>Supabase, Inc.</strong> (USA): server and account hosting. Data is stored in Paris (European Union). Technical access from abroad (support, maintenance) remains possible; it is covered by Supabase's data processing agreement and the European Commission's standard contractual clauses.</li>
 <li><strong>Google</strong>: payments (Google Play), counting objects in the photo (ML Kit, runs on the phone), turning the end-of-walk position into a city name (the phone's geocoding service).</li>
+<li><strong>GitHub, Inc.</strong> (USA): hosting of this website. GitHub may log visitors' IP addresses for the security of its service. This website uses no cookies or trackers.</li>
 </ul>
 
 <h2>How long?</h2>
-<p>As long as your account exists. When you delete it, everything is erased immediately: account, progress, friends, challenges, league, map contributions. The anonymous Shared forest totals cannot identify you.</p>
+<ul>
+<li>Your account and everything with it: as long as you use it. <strong>After 3 years without any activity (sign-in or saved walk), it is deleted automatically.</strong></li>
+<li>When you delete it, everything is erased immediately: account, progress, recorded purchases, friends, challenges, league, map contributions. Copies may remain for a few days in the host's technical backups until they are erased automatically. The Shared forest is recalculated without you.</li>
+<li>Technical data erased along the way: Canopy rankings after 8 weeks (only your latest league is kept), challenges 30 days after they end, duo walks after 30 days.</li>
+<li>Purchase receipts are also kept by Google Play, under its own rules.</li>
+</ul>
 
 <h2>Your rights</h2>
-<p>You can access, correct, export, object to, restrict or erase your data. To delete your account: <strong>Profile → Delete my account</strong> in the app, or see <a href="suppression-compte.html#en">this page</a>. For anything else, write to <a href="mailto:novera.app.contact@gmail.com">novera.app.contact@gmail.com</a>; we answer within a month. You can also complain to your data protection authority (in France, the <a href="https://www.cnil.fr/fr/plaintes">CNIL</a>).</p>
+<p>You can access, correct, export (portability), object to, restrict or erase your data.</p>
+<ul>
+<li><strong>Erase</strong>: <strong>Profile → Delete my account</strong> in the app, or see <a href="suppression-compte.html#en">this page</a>.</li>
+<li><strong>Correct</strong>: your username and language can be changed in the Profile.</li>
+<li><strong>Get a copy</strong> of your data in a readable file (JSON), or any other right: write to <a href="mailto:novera.app.contact@gmail.com">novera.app.contact@gmail.com</a> from your account's address. We answer within a month.</li>
+</ul>
+<p>You can also complain to your data protection authority (in France, the <a href="https://www.cnil.fr/fr/plaintes">CNIL</a>).</p>
 
 <h2>Age</h2>
 <p>Treep is for people aged 13 and over. When creating the account you state your age range; the app refuses under-13s. At 13 or 14, a parent must agree before the account is created (French Data Protection Act, article 45). A parent can ask to access or delete their child's data at novera.app.contact@gmail.com.</p>
 
 <h2>Security</h2>
-<p>Encrypted connections (HTTPS), hashed passwords, each player only reaches their own data and what their friends may see.</p>
+<p>Encrypted connections (HTTPS). Hashed passwords, never readable. Sign-in session kept in the phone's encrypted vault. Each player only reaches their own data and what their friends may see. Purchases checked with Google Play. If a data breach puts you at risk, we notify the CNIL within 72 hours, and you too if the risk is high.</p>
 
 <h2>Changes</h2>
-<p>If this policy changes, the date at the top changes too; for a significant change, the app lets you know.</p>
+<p>If this policy changes, the date at the top changes too; for a significant change, we tell you before it applies.</p>
 </body>
 </html>
