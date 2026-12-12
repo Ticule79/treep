@@ -7,18 +7,18 @@ const en = !(navigator.language || 'fr').toLowerCase().startsWith('fr');
 const T = en ? {
   title: 'Your Treep account',
   confirmed: 'Your address is confirmed! Go back to Treep and sign in. Brindille is waiting.',
-  recovery: 'Choose your new password (8 characters or more).',
+  recovery: 'Choose your new password: 8 characters or more, with at least one letter and one digit.',
   pw: 'New password', pw2: 'Confirm it', save: 'Save my password',
-  short: 'At least 8 characters.', diff: 'The two passwords differ.',
+  short: 'At least 8 characters, with at least one letter and one digit.', diff: 'The two passwords differ.',
   done: 'Password changed! You are signed out everywhere: go back to Treep and sign in with it.',
   expired: 'This link has expired or was already used. Ask for a new one in the app.',
   none: 'Nothing to do here. Open Treep on your phone.',
 } : {
   title: 'Ton compte Treep',
   confirmed: 'Ton adresse est confirmée ! Retourne dans Treep et connecte-toi. Brindille t\'attend.',
-  recovery: 'Choisis ton nouveau mot de passe (8 caractères ou plus).',
+  recovery: 'Choisis ton nouveau mot de passe : 8 caractères ou plus, avec au moins une lettre et un chiffre.',
   pw: 'Nouveau mot de passe', pw2: 'Confirme-le', save: 'Enregistrer mon mot de passe',
-  short: 'Au moins 8 caractères.', diff: 'Les deux mots de passe sont différents.',
+  short: 'Au moins 8 caractères, avec au moins une lettre et un chiffre.', diff: 'Les deux mots de passe sont différents.',
   done: 'Mot de passe changé ! Tu es déconnecté partout : retourne dans Treep et connecte-toi avec.',
   expired: 'Ce lien a expiré ou a déjà servi. Redemande-en un dans l\'appli.',
   none: 'Rien à faire ici. Ouvre Treep sur ton téléphone.',
@@ -51,7 +51,7 @@ else say(T.none);
 $('form').addEventListener('submit', async e => {
   e.preventDefault();
   const pw = $('pw').value;
-  if (pw.length < 8) return say(T.short, true);
+  if (pw.length < 8 || !/[a-zA-Z]/.test(pw) || !/\d/.test(pw)) return say(T.short, true); // même règle que Supabase
   if (pw !== $('pw2').value) return say(T.diff, true);
   $('save').disabled = true;
   const { error } = await sb.auth.updateUser({ password: pw });
