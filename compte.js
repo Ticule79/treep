@@ -11,7 +11,9 @@ const T = en ? {
   pw: 'New password', pw2: 'Confirm it', save: 'Save my password',
   short: 'At least 8 characters, with at least one letter and one digit.', diff: 'The two passwords differ.',
   done: 'Password changed! You are signed out everywhere: go back to Treep and sign in with it.',
-  expired: 'This link has expired or was already used. Ask for a new one in the app.',
+  confirm: 'One last step: confirm your address.', confirmBtn: 'Confirm my address',
+  retry: 'It didn\'t go through. Check your connection and try again.',
+  expired: 'This link has expired or was already used. If you were confirming your address, it may already be done: try signing in to Treep. Otherwise, ask for a new link in the app.',
   none: 'Nothing to do here. Open Treep on your phone.',
 } : {
   title: 'Ton compte Treep',
@@ -20,7 +22,9 @@ const T = en ? {
   pw: 'Nouveau mot de passe', pw2: 'Confirme-le', save: 'Enregistrer mon mot de passe',
   short: 'Au moins 8 caractères, avec au moins une lettre et un chiffre.', diff: 'Les deux mots de passe sont différents.',
   done: 'Mot de passe changé ! Tu es déconnecté partout : retourne dans Treep et connecte-toi avec.',
-  expired: 'Ce lien a expiré ou a déjà servi. Redemande-en un dans l\'appli.',
+  confirm: 'Dernière étape : confirme ton adresse.', confirmBtn: 'Confirmer mon adresse',
+  retry: 'Ça n\'a pas marché. Vérifie ta connexion et réessaie.',
+  expired: 'Ce lien a expiré ou a déjà servi. Si tu confirmais ton adresse, c\'est peut-être déjà fait : essaie de te connecter dans Treep. Sinon, redemande un lien dans l\'appli.',
   none: 'Rien à faire ici. Ouvre Treep sur ton téléphone.',
 };
 
@@ -30,6 +34,7 @@ document.documentElement.lang = en ? 'en' : 'fr';
 document.title = 'Treep · ' + T.title;
 $('title').textContent = T.title;
 $('l-pw').textContent = T.pw; $('l-pw2').textContent = T.pw2; $('save').textContent = T.save;
+$('confirm').textContent = T.confirmBtn;
 
 // Les jetons arrivent dans le fragment (#…) : lus une fois, puis retirés de l'adresse (historique, captures d'écran).
 const h = new URLSearchParams(location.hash.slice(1));
@@ -38,7 +43,18 @@ history.replaceState(null, '', location.pathname);
 const sb = supabase.createClient(SB_URL, SB_KEY, { auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false } });
 
 if (h.get('error') || q.get('error')) say(T.expired, true);
-else if (h.get('type') === 'recovery' && h.get('access_token')) {
+else if (h.get('token_hash') && h.get('type') === 'email') {
+  // Le jeton n'est consommé qu'au clic : un lien préchargé ou ouvert deux fois ne le grille pas.
+  say(T.confirm);
+  $('confirm').hidden = false;
+  $('confirm').addEventListener('click', async () => {
+    $('confirm').disabled = true;
+    const { error } = await sb.auth.verifyOtp({ token_hash: h.get('token_hash'), type: 'email' });
+    if (error && error.status !== 403) { $('confirm').disabled = false; return say(T.retry, true); } // réseau, serveur, trop d'essais
+    $('confirm').hidden = true;
+    if (error) say(T.expired, true); else say(T.confirmed);
+  });
+} else if (h.get('type') === 'recovery' && h.get('access_token')) {
   sb.auth.setSession({ access_token: h.get('access_token'), refresh_token: h.get('refresh_token') || '' }).then(({ error }) => {
     if (error) return say(T.expired, true);
     say(T.recovery);
